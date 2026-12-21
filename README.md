@@ -91,7 +91,7 @@ Note: portable macOS `.app.tar.gz` assets are optional and may be absent in some
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) `24.14.0` (see `.nvmrc`)
+- [Node.js](https://nodejs.org/) `24.24.0` (see `.nvmrc`)
 - [Rust stable](https://www.rust-lang.org/tools/install)
 - Tauri system dependencies: https://v2.tauri.app/start/prerequisites/
 
